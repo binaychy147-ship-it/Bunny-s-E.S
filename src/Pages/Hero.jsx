@@ -9,7 +9,7 @@ function Hero() {
         uppercase tracking-widest text-green-500">
         Your Trusted Electrical Partner
       </p>
-        <h1 className="text-4xl font-bold leading-tight md:text-5xl">Your Space, Our Connection <br/>POWERING YOUR HOME, SAFELY</h1>
+        <h1 className="text-4xl font-bold leading-tight md:text-5xl text-blue-600">Your Space, Our Connection <br/>POWERING YOUR HOME, SAFELY</h1>
         
          <p className="mt-6 max-w-lg
         text-lg leading-8 text-gray-800">
@@ -30,11 +30,11 @@ function Hero() {
         </a>
 
         <a
-          href="tel:+977-9763818420"
+          href="Services"
           className="rounded-lg border border-slate-500
-          px-6 py-3 font-semibold hover:bg-slate-800"
+          px-6 py-3 font-semibold hover:bg-cyan-600"
         >
-          Call Now
+          See Services →
         </a>
       </div>
 
@@ -42,7 +42,7 @@ function Hero() {
 
       {/* right side */}
       <div>
-        <img src="profile.png" alt="profile" className="h-105 w-115 rounded-full object-cover" />
+        <img src="profile.png" alt="profile" className="h-80 w-full object-cover sm:h-145 rounded-full" />
 
 
       </div>

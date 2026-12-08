@@ -17,7 +17,7 @@ Service: ${service}
 Location: ${location}
 Job Details: ${message}`
 
-    const url = `https://wa.me/9779763818420?text=${encodeURIComponent(text)}`
+    const url = `https://wa.me/9779812771649?text=${encodeURIComponent(text)}`
 
     window.open(url, "_blank")
   }
@@ -25,21 +25,21 @@ Job Details: ${message}`
   return (
     <section
       id="contact"
-      className="bg-blue-300 text-slate-900"
+      className=" text-slate-900"
     >
       <div className="flex sm:flex-row flex-col
-        min-h-screen items-center justify-center p-12 gap-10">
+        min-h-screen items-center justify-center p-12 gap-10 bg-white">
 
         {/* Left Side */}
         <div className="w-full sm:w-1/2">
 
           <p className="mb-4 text-sm font-semibold
-            uppercase tracking-widest">
+            uppercase tracking-widest text-green-500">
             Get In Touch
           </p>
 
           <h1 className="text-4xl font-bold
-            leading-tight md:text-5xl">
+            leading-tight md:text-5xl text-blue-600">
             Need a Hand?
             <br />
             Let's Talk.
@@ -51,9 +51,6 @@ Job Details: ${message}`
             Tell Bunny what you're working on.
           </p>
 
-          <p className="mt-4 text-lg">
-            आफ्नो कामको विवरण पठाउनुहोस्।
-          </p>
 
 
           <a
@@ -67,7 +64,7 @@ Job Details: ${message}`
           </a>
 
           <div className="mt-10">
-            <p className="text-xs font-bold
+            <p className="text-sm font-bold
               uppercase tracking-widest">
               Social Handle
             </p>
@@ -76,13 +73,13 @@ Job Details: ${message}`
               href="https://www.instagram.com/apka___bunny?hvrq=M3RzcWVwbHFzaWU3&utm_source=qr"
               target="_blank"
               rel="noreferrer"
-              className="mt-3 inline-block text-lg"
+              className="mt-3 inline-block text-lg font-bold"
             >
               Instagram ↗
             </a>
             <br />
             
-            <a href="https://www.facebook.com/share/1FFer1sobD/?mibextid=wwXIfr" target="_blank" rel="noreferrer" className="mt-3 inline-block text-lg">
+            <a href="https://www.facebook.com/share/1FFer1sobD/?mibextid=wwXIfr" target="_blank" rel="noreferrer" className="mt-3 inline-block text-lg font-bold">
               Facebook ↗
             </a>
 
@@ -92,7 +89,7 @@ Job Details: ${message}`
 
         {/* Right Side */}
         <div className="w-full sm:w-1/2
-          rounded-xl bg-white p-6 md:p-10 shadow-lg">
+          rounded-xl bg-purple-50 p-6 md:p-12 shadow-lg">
 
           <h2 className="text-2xl font-bold
             border-b border-gray-200 pb-5">
@@ -136,11 +133,9 @@ Job Details: ${message}`
                   focus:border-slate-900"
               >
                 <option value="">Select a service</option>
-                <option>House Wiring</option>
-                <option>Lighting Installation</option>
-                <option>Electrical Repair</option>
-                <option>Fan Installation</option>
-                <option>Maintenance</option>
+                <option>Electrical Wiring</option>
+                <option>Installation</option>
+                <option>Electrical Repair/Maintenance</option>
                 <option>Other Electrical Work</option>
               </select>
             </div>
@@ -185,12 +180,12 @@ Job Details: ${message}`
             <button
               type="submit"
               className="w-full flex items-center
-                justify-between rounded-md bg-slate-900
+                justify-between rounded-md bg-green-800
                 px-5 py-4 font-semibold text-white
                 hover:bg-slate-800"
             >
               Prepare WhatsApp Message
-              <span className="text-xl">↗</span>
+              <span className="text-lg">↗</span>
             </button>
 
             <p className="text-center text-sm text-gray-500">
